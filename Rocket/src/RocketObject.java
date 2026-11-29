@@ -39,10 +39,9 @@ public class RocketObject {
         graphicsObject.fillPolygon(xPoints2, yPoints2, nPoints);
         ImageIcon image = new ImageIcon("images.png");
         graphicsObject.drawImage(image.getImage(), x, (int) (y+(100 * height)), (int)(width * 100), (int)(height * 100), null);
-        IO.println((int) (height * 100));
         graphicsObject.setFont(new Font("SansSerif", Font.BOLD, 10));
         graphicsObject.setColor(Color.BLUE);
-        graphicsObject.drawString("Harrison's Rocket", x, (int) (y+(100 * height)));
+        graphicsObject.drawString("Harrison's Rocket 🚀", x, (int) (y+(100 * height)));
     }
 
     public int getX() {

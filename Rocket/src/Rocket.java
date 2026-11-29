@@ -20,11 +20,11 @@ public class Rocket extends JPanel {
         makeBackground(g);
         RocketObject rocket1 = new RocketObject(0, 0, 0.5, 0.5, Color.RED, g);
         rocket1.drawRocket();
-        RocketObject rocket2 = new RocketObject(400, 200, 0.1, 0.1, Color.GREEN, g);
+        RocketObject rocket2 = new RocketObject(400, 200, 0.1, 0.9, Color.GREEN, g);
         rocket2.drawRocket();
-        RocketObject rocket3 = new RocketObject(200, 300, 1, 1, Color.YELLOW, g);
+        RocketObject rocket3 = new RocketObject(200, 300, 1, 0.1, Color.YELLOW, g);
         rocket3.drawRocket();
-        RocketObject rocket4 = new RocketObject(100, 100, 0.8, 0.8, Color.GREEN, g);
+        RocketObject rocket4 = new RocketObject(100, 100, 0.8, 0.8, new Color(140, 38, 191), g);
         rocket4.drawRocket();
 
     }

@@ -44,10 +44,15 @@ public class FallFestival extends JPanel {
         g.fillRect(0, 400, 1000, 800); // draw the ground
         g.setColor(new Color(51, 37, 29, 255)); // dark brown
         drawRoad(g); // draw the road
-        Tree.drawTree(g, 700, 350, 125); // draw trees
-        Tree.drawTree(g, 300, 350, 125);
-        Tree.drawTree(g, 900, 500, 150);
-        Tree.drawTree(g, 100, 500, 150);
+        Tree[] trees = new Tree[4];
+        trees[0] = new Tree(g, 700, 350, 125);
+        trees[1] = new Tree(g, 300, 350, 125);
+        trees[2] = new Tree(g, 900, 500, 150);
+        trees[3] = new Tree(g, 100, 500, 150);
+        IO.println(trees[1]);
+        for (Tree tree : trees) {
+            tree.draw();
+        }
         g.setColor(new Color(87, 59, 50, 255)); // light brown
         for (int i = 0; i < 5; i++) // make the line thicker (and also use a for loop)
             g.drawLine((800+i), 600, (800+i), 700);
@@ -65,7 +70,7 @@ public class FallFestival extends JPanel {
         frame.setSize(1000, 800);
         frame.setLocation(0, 0);
         //frame.setResizable(false);
-        //tells the java program to exit when the graphics window is closed
+        //tells the Java program to exit when the graphics window is closed
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         //put the panel on the frame and make it visible

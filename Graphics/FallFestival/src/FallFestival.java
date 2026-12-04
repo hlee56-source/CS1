@@ -36,7 +36,11 @@ public class FallFestival extends JPanel {
         int[] yPoints = {400, 400, 800, 800};
         g.fillPolygon(xPoints, yPoints, 4);
     }
-
+    public void drawTrees(Tree[] trees) {
+        for (Tree tree : trees) {
+            tree.draw();
+        }
+    }
     public void paintComponent (Graphics g)	{
         Sun.drawSunset(g);
         Sun.drawSunBeams(g, 500, 400, 50);
@@ -49,10 +53,7 @@ public class FallFestival extends JPanel {
         trees[1] = new Tree(g, 300, 350, 125);
         trees[2] = new Tree(g, 900, 500, 150);
         trees[3] = new Tree(g, 100, 500, 150);
-        IO.println(trees[1]);
-        for (Tree tree : trees) {
-            tree.draw();
-        }
+        drawTrees(trees);
         g.setColor(new Color(87, 59, 50, 255)); // light brown
         for (int i = 0; i < 5; i++) // make the line thicker (and also use a for loop)
             g.drawLine((800+i), 600, (800+i), 700);

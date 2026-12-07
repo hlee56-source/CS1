@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" build-on-make="true" name="FactorFInder:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/FactorFInder_jar</output-path>
+    <root id="archive" name="FactorFInder.jar">
+      <element id="module-output" name="FactorFInder" />
+    </root>
+  </artifact>
+</component>
